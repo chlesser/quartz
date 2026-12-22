@@ -4,7 +4,8 @@ As explosions sound in the distance, a Spartan rises from her trench and leads a
 **Statistics:**   
 Health: 35  
 Shields: 50  
-Health per rank up: 5 (1d8)  
+Health Per Rank Up: 5 (1d8)  
+Interaction Points Per Rank Up: 5
 Speed: 30 feet  
 Size: Medium  
 Recommended Starting Weaponry: Battle Rifle, Magnum Pistol  
@@ -14,7 +15,7 @@ Gun Slots: 3
 Grenade Slots: 6
 
 ### Starting Ability
-*Command*. Twice per downtime, as a Secondary Operation, you may command an ally to take a Primary Operation at the same time that you take yours. 
+*Command*. Twice per downtime, as a Secondary Operation, you may command an ally that can hear you to take a Primary Operation at the same time that you take yours. 
 
 ### 2nd Lieutenant
 **Hearty:** Add \+7 to your base health.  
@@ -26,7 +27,7 @@ Grenade Slots: 6
 ### 1st Lieutenant
 **Well-Rounded:** You may add \+2 damage to all weapon attacks.  
 **Fast:** Gain an extra \+5 feet of movement speed.  
-**Medic:** During a downtime, you can create up to 3 medpacs.
+**Medic:** During a downtime, you can create up to 3 medkits.
 
 ### Captain
 **Assist:** When someone attacks a creature you damaged during your last turn, each of your allies attacks deals an additional \+3 damage, and the target’s dodge is decreased by \-5.  

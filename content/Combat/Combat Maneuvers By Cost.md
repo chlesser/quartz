@@ -1,18 +1,28 @@
 ## Combat Maneuvers by Cost
 ### Primary Operation
+[[Attack]]
+[[Board]]
 [[Dash]]
 [[Ground Pound]]
+[[Heal]]
+[[Hijack]]
 [[Hide]]
+[[Melee Attack]]
+[[Revive]]
 [[Take Caution]]
 [[Throw]]
+[[Use Grenade]]
 ### Secondary Operation
 [[Draw Fire]]
 [[Prepare]]
 [[Push]]
+[[Reload]]
 ### Tertiary Operation
+[[Change Weapon]]
 [[Identify]]
-[[Move]]
+[[Interact]]
 [[Peek Fire]]
+[[Reposition]]
 [[Survey]]
 [[Switch]]
 ### Primary, Secondary Operation

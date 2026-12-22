@@ -1,4 +1,4 @@
-wad# Rules
+# Rules
 ![[Basic Rules]]
 ![[Interactions]]
 ![[Superiorities and Expertises]]

@@ -3,13 +3,15 @@ In combat, creatures are capable of making quick maneuvers in the heat of battle
 
 ![[All In]]
 
+![[Attack]]
+
 ![[Brace]]
+
+![[Change Weapon]]
 
 ![[Dash]]
 
 ![[Disarm]]
-
-![[Warcry]]
 
 ![[Draw Fire]]
 
@@ -23,6 +25,8 @@ In combat, creatures are capable of making quick maneuvers in the heat of battle
 
 ![[Ground Pound]]
 
+![[Heal]]
+
 ![[Hide]]
 
 ![[Identify]]
@@ -31,7 +35,9 @@ In combat, creatures are capable of making quick maneuvers in the heat of battle
 
 ![[Knockdown]]
 
-![[Move]]
+![[Reposition]]
+
+![[Revive]]
 
 ![[Peek Fire]]
 
@@ -39,15 +45,17 @@ In combat, creatures are capable of making quick maneuvers in the heat of battle
 
 ![[Prime]]
 
+![[Melee Attack]]
+
 ![[Push]]
 
 ![[Quick Footed]]
 
-![[Take Caution]]
-
 ![[Ready]]
 
 ![[Recover]]
+
+![[Reload]]
 
 ![[Scramble]]
 
@@ -57,4 +65,10 @@ In combat, creatures are capable of making quick maneuvers in the heat of battle
 
 ![[Switch]]
 
+![[Take Caution]]
+
 ![[Throw]]
+
+![[Use Grenade]]
+
+![[Warcry]]

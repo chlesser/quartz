@@ -1,9 +1,9 @@
 ### Brute Shot
 
-|                                                                                                        |                                                                                                                                                      |                               |
-| ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
-| **Core**                                                                                               | **Properties**                                                                                                                                       | **Special Abilities**         |
-| **Dodge:** DC 45<br>**Damage:** 22 (4d10)<br>**Attacks:** 2<br>**Ammo Die:** 4d4<br>**Range:** 25 feet | **Size:** Large<br>**Type:** Explosive<br>**Dual-Wield:** No<br>**Precision Weapon:** No<br>**Called Shot Bonus:** N/A<br>**Cover Negation:** Flimsy | _Brutal Edge_<br>_Detonation_ |
+|                                                                                                        |                                                                                                                                                         |                               |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **Core**                                                                                               | **Properties**                                                                                                                                          | **Special Abilities**         |
+| **Dodge:** DC 45<br>**Damage:** 22 (4d10)<br>**Attacks:** 2<br>**Ammo Die:** 3d4<br>**Range:** 25 feet | **Gun Slots:** 2.5<br>**Type:** Explosive<br>**Dual-Wield:** No<br>**Precision Weapon:** No<br>**Called Shot Bonus:** N/A<br>**Cover Negation:** Flimsy | _Brutal Edge_<br>_Detonation_ |
 
 #### Special Abilities
 **Brutal Edge:** When making a Punch melee attack, you may add an additional +7 (2d6) Kinetic damage while using the Brute Shot.

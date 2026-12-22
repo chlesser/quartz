@@ -23,14 +23,16 @@ When attempting to throw a grenade beyond its range, the Dodge DC of the grenade
 If you choose to detonate a grenade while you are within 5 feet of the target, the Dodge DC of the grenade increases by 35, but you are exposed to the grenade’s blast as well, taking half damage (rounded down) on a failed dodge and no damage on a success.
 ## Grenade List
 
-![[Stun Grenade Stats]]
+![[a_Covenant Grenades]]
 
-![[Fragmentation Grenade Stats]]
+![[a_Promethean Grenades]]
 
-![[Incendiary Grenade Stats]]
+![[a_UNSC Grenades]]
 
-![[Plasma Grenade Stats]]
 
-![[Pulse Grenade Stats]]
 
-![[Smoke Grenade Stats]]
+
+
+
+
+

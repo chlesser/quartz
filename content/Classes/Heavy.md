@@ -4,7 +4,8 @@ A massive warrior comes barreling through his foes, with a chaingun in hand. His
 **Statistics:**  
 Health: 60  
 Shields: 75  
-Health per rank up: 7 (1d12)  
+Health Per Rank Up: 7 (1d12)  
+Interaction Points Per Rank Up: 5
 Speed: 20 feet  
 Size: Medium  
 Recommended Starting Weaponry: Chaingun  

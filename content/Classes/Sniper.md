@@ -4,7 +4,8 @@ A lone man sits in a sniper perch, waiting for his quarry to come into his sight
 **Statistics:**  
 Health: 15  
 Shields: 25  
-Health per rank up: 3 (1d4)  
+Health Per Rank Up: 3 (1d4) 
+Interaction Points Per Rank Up: 5
 Speed: 35 feet  
 Size: Medium  
 Recommended Starting Weaponry: Sniper Rifle, Magnum Pistol  

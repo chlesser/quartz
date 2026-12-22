@@ -1,3 +1,3 @@
 ### Dash
-Cost: Primary Operation  
-Effect: When taking the Dash maneuver, double your movement speed for that turn.
+**Cost**: Primary Operation  
+**Effect**: Double your movement speed this turn.

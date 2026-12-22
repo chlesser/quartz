@@ -1,3 +1,3 @@
 ### Prepare
-Cost: Secondary Operation  
-Effect: When taking the Prepare maneuver, you gain an additional Reactionary Operation until the start of your next turn.
+**Cost**: Secondary Operation  
+**Effect**: Gain an additional Reactionary Operation until the start of your next turn.

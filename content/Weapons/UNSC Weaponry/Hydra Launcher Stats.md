@@ -1,9 +1,9 @@
 ### Hydra Launcher
 
-|                                                                                                                          |                                                                                                                                                        |                          |
-| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------ |
-| **Core**                                                                                                                 | **Properties**                                                                                                                                         | **Special Abilities**    |
-| **Dodge:** DC 65<br>**Damage:** 33 (6d10)<br>**Attacks:** 2<br>**Ammo Die:** 3d6<br>**Range:** 20 feet, (100 feet homed) | **Size:** Massive<br>**Type:** Explosive<br>**Dual-Wield:** No<br>**Precision Weapon:** No<br>**Called Shot Bonus:** N/A<br>**Cover Negation:** Flimsy | _Homing_<br>_Detonation_ |
+|                                                                                                                          |                                                                                                                                                       |                          |
+| ------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| **Core**                                                                                                                 | **Properties**                                                                                                                                        | **Special Abilities**    |
+| **Dodge:** DC 65<br>**Damage:** 33 (6d10)<br>**Attacks:** 2<br>**Ammo Die:** 2d4<br>**Range:** 20 feet, (100 feet homed) | **Gun Slots:** 3<br>**Type:** Explosive<br>**Dual-Wield:** No<br>**Precision Weapon:** No<br>**Called Shot Bonus:** N/A<br>**Cover Negation:** Flimsy | _Homing_<br>_Detonation_ |
 
 #### Special Abilities
 **Homing:** You can use Primary Operation to home in on up to 2 creatures or vehicles within homing range, which makes the Dodge DC 90 for the next attack made with the Hydra Launcher against the targeted creature or vehicle.

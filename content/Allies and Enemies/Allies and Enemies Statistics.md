@@ -29,7 +29,7 @@ _(Operational)_ **Skill Name:** Description of Operational Skills this creature 
 These sizes are accounting for a grid where each square is 5x5 feet.
 
 #### Combat Maneuvers  
-Unless otherwise stated in the creature’s stat block, creatures are not capable of using any combat maneuvers.
+All creatures have access to the Weapon Attack, Use Grenade, Melee Attack, Reload, Change Weapon, and Interact maneuvers. The damage and Dodge DC of each creature's melee attack is changed from the default and listed in their statistics. Unless otherwise listed, creatures do not have access to other Combat Maneuvers.
 
 #### Weapon Superiority and Expertise  
 Many creatures have superiority or expertise in certain weapons and will thus be significantly more efficient with them. The bonuses they get are dependent on the size of the weapon and are as follows:

@@ -4,7 +4,8 @@ A single Spartan charges a line of elites, wielding an assault rifle with deadly
 **Statistics**:  
 Health: 40  
 Shields: 40  
-Health per rank up: 5 (1d8)  
+Health Per Rank Up: 5 (1d8) 
+Interaction Points Per Rank Up: 5
 Speed: 35 feet  
 Size: Medium  
 Recommended Starting Weaponry: An Assault Rifle and a Magnum Pistol  
@@ -26,7 +27,7 @@ Grenade Slots: 6
 ### 1st Lieutenant
 **Well-Rounded:** You may add \+2 damage to all weapon attacks.  
 **Fast:** Gain an extra \+5 movement speed.  
-**Medic:** During a downtime, you can create up to 3 medpacs.
+**Medic:** During a downtime, you can create up to 3 medkits.
 
 ### Captain
 **Revitalize:** Twice per downtime, you may use a Secondary Operation to regain \+9 (2d8) health.   

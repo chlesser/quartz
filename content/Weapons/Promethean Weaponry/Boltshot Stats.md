@@ -1,9 +1,9 @@
 ### Boltshot
 
-|                                                                                                       |                                                                                                                                                     |                                   |
-| ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| **Core**                                                                                              | **Properties**                                                                                                                                      | **Special Abilities**             |
-| **Dodge:** DC 55<br>**Damage:** 9 (2d8)<br>**Attacks:** 2<br>**Ammo Die:** 3d10<br>**Range:** 30 feet | **Size:** Small<br>**Type:** Hardlight<br>**Dual-Wield:** Yes<br>**Precision Weapon:** Yes<br>**Called Shot Bonus:** +5<br>**Cover Negation:** Weak | _Alternate Fire_<br>_Shared Ammo_ |
+|                                                                                                      |                                                                                                                                                        |                                   |
+| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
+| **Core**                                                                                             | **Properties**                                                                                                                                         | **Special Abilities**             |
+| **Dodge:** DC 55<br>**Damage:** 9 (2d8)<br>**Attacks:** 2<br>**Ammo Die:** 3d6<br>**Range:** 30 feet | **Gun Slots:** 0.5<br>**Type:** Hardlight<br>**Dual-Wield:** Yes<br>**Precision Weapon:** Yes<br>**Called Shot Bonus:** +5<br>**Cover Negation:** Weak | _Alternate Fire_<br>_Shared Ammo_ |
 
 #### Special Abilities
 **Alternate Fire:** The Boltshot has an alternate firing mode that can be seen in the stat block below. Switching between firing modes costs a Tertiary Operation.

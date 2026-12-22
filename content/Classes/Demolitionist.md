@@ -5,7 +5,8 @@ As command gives the order for the enemy base to be blown to smithereens, the De
 **Statistics:**  
 Health: 55  
 Shields: 60  
-Health per rank up: 6 (1d10)  
+Health Per Rank Up: 6 (1d10) 
+Interaction Points Per Rank Up: 5
 Speed: 25 feet  
 Size: Medium  
 Recommended Starting Weaponry: Grenade Launcher, Magnum Pistol  
@@ -30,7 +31,7 @@ Grenade Slots: 10
 **Vigorous:** You receive a \+20 for any lifting check you make.
 
 ### Captain
-**Demolitions Expert:** You can treat all explosive weapons as one size category smaller.  
+**Demolitions Expert:** All explosive weapons take up one less gun slot.
 **Grenadier:** When you use a grenade, its Dodge DC increases by 5, its range increases by 10 feet, and radius increases by 5 feet. Additionally, when you use a Primary Operation to throw a grenade, you may throw a second grenade without expending any Operations.  
 **Twice the Pride:** When using a weapon with Detonation or grenade, you may designate a second main target granted that they are within 5 feet of the initial main target.
 
@@ -83,5 +84,5 @@ Grenade Slots: 10
 **Berserker:** When you fall below half base health, you take half damage (rounded down) from all attacks. Additionally, all melee attacks deal twice the attack’s base amount of damage dice.
 
 ### Hyper-Lethal Vector
-**Landmine:** You may spend an hour to create up to two landmines a foot across and a foot wide. These mines can be detonated from up to 5 miles away, or when triggered by at least five pounds of pressure. This mine can be attached to any surface or buried underground, taking five extra pounds of pressure to detonate for each foot underground it is. Any creature who steps on the landmine instantly takes 28 (5d10) explosive damage with no dodge, and all creatures within 20 feet must make a Dodge DC 80 or take full damage and be exposed to the Fallen effect, but only takes half damage (rounded down) on a success. The landmine can also be thrown up to 20 feet if so chosen. It takes a Primary Operation to detonate a landmine.  
+**Landmine:** You may spend an hour to create up to two landmines a foot across and a foot wide. These mines can be detonated from up to 5 miles away, or when triggered by at least five pounds of pressure. This mine can be attached to any surface. Any creature who steps on the landmine instantly takes 28 (5d10) explosive damage with no dodge, and all creatures within 20 feet must make a Dodge DC 80 or take full damage and be exposed to the Fallen effect, but only takes half damage (rounded down) on a success. The landmine can also be thrown up to 20 feet if so chosen. It takes a Primary Operation to detonate a landmine.  
 **Explosive Confidence:** As a Primary Operation once per downtime your explosive antics inspire your companions. Any allies, including you, within 30 feet of you may use a grenade as a Secondary Operation, and gain any abilities related to explosive damage and weapons that you have. This aura lasts for a minute.

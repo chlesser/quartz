@@ -1,7 +1,7 @@
 ## Turns, Operations, and Combat Time
 When considering a battle between a Spartan Fireteam and their foes, it is crucial to understand what is happening and when. What may be several minutes of planning and discussion to the players may be but a split-second to the Spartans they control. As such, Combat in *Break of Dawn* is divided into *Rounds*, which are themselves composed of a number of *Turns*, which are themselves further subdivided into units called *Operations*.
 
-Each *round* of combat represents 6 seconds of real time. In-game, a round of combat lasts until all creatures involved in that combat have taken a *turn*. A new round begins from the top of the initiative order after the last creature has taken their turn. On an individual turn, a creature takes a number of *Operations*, representing the different actions and feats of derring-do they can perform on their turn. On a single turn, a creature may take one *Primary* Operation, one *Secondary* Operation, and one *Tertiary* Operation, each one representing a split-second action or reaction undertaken in the heat of battle.
+Each *round* of combat represents 6 seconds of real time. In-game, a round of combat lasts until all creatures involved in that combat have taken a *turn*. A new round begins from the top of the initiative order after the last creature has taken their turn. On an individual turn, a creature takes a number of *Operations*, representing the different actions and feats of derring-do they can perform on their turn. On a single turn, a creature may take one *Primary* Operation, one *Secondary* Operation, and one *Tertiary* Operation in any order, each one representing a split-second action or reaction undertaken in the heat of battle. The options for what can be done as part of your turn are known as Combat Maneuvers, each of which requires a certain amount of Operations to be used.
 
 The order in which creatures’ turns progress in a given round of combat is determined at the very beginning of the combat encounter by rolling for *Initiative*.
 
@@ -10,58 +10,34 @@ At the beginning of combat, all creatures involved in the combat will roll a d10
 
 ### Operations
 #### Primary Operations
-Primary Operations are the main actions you do on your turn. During your turn in combat, there are many different options that you can choose. The Operations you can take are:
-
-**Attack:**   
-Use your Primary Operation to make an attack against a creature within range of the weapon. You can attack up to as many times as your current weapon allows.
-
-**Use an Item:**  
-Some items require a Primary Operation to use. You can expend a Primary Operation to immediately gain the effect of one such item that you possess. 
-
-**Revive:**  
-Use your Primary Operation to stabilize an unconscious ally; they regain 10 health and are exposed to the Wounded effect.
-
-**Grenade:**  
-Use your Primary Operation to make an attack with a grenade at a specified target. You may only do this if you have access to grenades. 
-
-**Punch:**   
-As a Primary Operation, a creature may make a punch attack against a target within 5 feet. The target must succeed on a dodge DC 65 or take 21 (6d6) kinetic damage. If the target succeeds the dodge, they take no damage.
+Primary Operations function as your main action during your turn. The most common uses of the Primary Operations include using Combat Maneuvers to attack with a weapon, revive an ally, or use a grenade, however there are many other available options. Many class abilities may also require the use of your Primary Operation to use. Your Primary Operation often serves as the most important part of your turn, and is considered the most valuable of the Operations.
 
 #### Secondary Operations  
-Some abilities are triggered in a Secondary Operation. On a creature’s turn, they may take one Secondary Operation before or after other types of Operations. It does not count as your Primary Operation, meaning that a creature can take a Secondary Operation and Primary Operation in the same turn.
-
-**Reload:**  
-A creature can use a Secondary Operation to reload their weapon after rolling a 1 on an Ammo Die (explained further in the Weapon Statistics section).
+Secondary Operations are another important aspect of your turn. They are often used in less important actions then Primary Operations, but are still utilized in numerous Combat Maneuvers and class abilities. Secondary Operations are one of the most versatile operations, and are often used to work in tandem with your Primary Operation in combat.
 
 #### Tertiary Operations  
-A Tertiary Operation is the smallest Operation a creature can take on its turn. Like a Secondary Operation, a creature may make one Tertiary Operation before or after any other Operations on its turn, and can be used alongside both Primary and Secondary Operations.
-
-**Change Weapons:**   
-A creature can use a Tertiary Operation to switch to another weapon in their possession. When they switch to a weapon, they may only make attacks with that weapon until they expend a Tertiary Operation to switch to a new weapon on another turn. 
-
-**Interact:**  
-Use a Tertiary Operation to interact with or activate a certain object within your reach, such as a door, console, lever, dropped weapon, etc. 
+Tertiary Operations are the least impactful operation taken during your turn. They include actions such as interacting with objects and picking up dropped weapons, and can be combined with other operations to carry out specific Combat Maneuvers. While they play a much smaller role in combat than both the Primary and Secondary Operations, they can be used for minor tasks and Combat Maneuvers.
 
 #### Reactive Operations  
-Certain abilities are used as Reactive Operations. These are special Operations that a creature takes as a result of an external trigger or event at no cost to the creature’s other Operations. Depending on the trigger, a creature may be able to use Reactive Operations even when it is not its turn. Abilities that cost Reactive Operations will specify that they cost Reactive Operations as well as their trigger. 
+Reactive Operations are special Operations that you may take as a result of an external trigger or event at no cost to your other Operations. Depending on the trigger, you may be able to use Reactive Operations even when it is not your turn. Abilities that cost Reactive Operations will specify that they cost a Reactive Operation as well as a description of the necessary trigger. Like the other Operations, you only receive one Reactive Operation per turn.
 
 #### Other Operations  
 At the GM’s discretion, any other actions not listed above could be designated as certain Operations. 
 
-#### Maneuvers
-In addition to the actions described above, there are many [[Combat Maneuvers]] that may not always succeed. These may require multiple operations and/or an interaction check to succeed. They are detailed in the [[Combat Maneuvers]] or [[Combat Maneuvers By Cost]] sections.
+#### Combat Maneuvers
+Combat Maneuvers serve as the standard list of actions available for you in combat. With these, you can make weapon attacks, support allies, and hinder enemies. Each Combat Maneuver requires a certain amount of Operations to execute, ranging from just a single Tertiary Operation, to all three of your Operations. Given the wide variance in Combat Maneuvers, you will likely be able to carry out multiple in a single turn. The wide majority of the actions taken during combat are governed by Combat Maneuvers.
 
 ### Damage and Injury  
 Ultimately, the goal of combat will be either to sufficiently injure your opponent so that they are no longer a threat to you, or to prevent them from doing so to you. By taking the *Attack* Primary Operation, a creature makes an attack with the weapon they are currently armed with against a target creature (or target creatures, dependent on the nature of the attack and the weapon used), who must then attempt to avoid the attack (by dodging) or suffer injury (damage) from it, reducing the target creature’s Health by a certain amount (see **Health**, **Damage Types**, and **Death**, below)
 
 #### Health  
-Health represents the amount of physical trauma a creature or vehicle can sustain without dying or being destroyed. When a creature or vehicle takes damage, they lose health. The only ways to recover lost health are through downtime (see **Downtime**) or through using a medpac (see **Medpacs**). When a creature’s health is reduced to 0, they are dead, and when a vehicle’s health is reduced to 0, it is destroyed. However, when a Spartan’s health is reduced to 0, they instead fall unconscious (see **Death**). 
+Health represents the amount of physical trauma a creature or vehicle can sustain without dying or being destroyed. When a creature or vehicle takes damage, they lose health. The only ways to recover lost health are through downtime (see **Downtime**) or through using a medkit. When a creature’s health is reduced to 0, they are dead, and when a vehicle’s health is reduced to 0, it is destroyed. However, when a Spartan’s health is reduced to 0, they instead fall unconscious. 
 
 #### Shields  
 Many creatures and vehicles possess Shields in addition to their base health. Shields are a semi-tangible energy field that protects a creature from harm. When a creature with shields takes damage from an attack, they take the damage directly to their shields instead of their health, only taking damage to their health if they have 0 shields remaining with the exception of certain damage types (such as Hardlight). The Primary advantage of shields is that they can regenerate at a much faster rate than a creature’s health. When a creature with shields goes one full round of combat without taking any new damage to their shields, they regain up to half of their maximum shields (rounded down) at the start of their turn, even if they have no shields remaining. You only gain the benefits of shields while wearing armor.
 
-#### Medpacs  
-All Spartans can carry up to 3 medpacs at any given time and can be used to heal health. To use a medpac you must spend your Primary Operation and target a creature within 5 feet. The creature is healed an amount equal to half of the result of a Medicinal interaction (rounded down), including all bonuses. 
+#### Medkits  
+All Spartans can carry up to 3 medkits at any given time and can be used to heal health. To use a medkit you must spend your Primary Operation and target a creature within 5 feet. The creature is healed an amount equal to half of the result of a Medicinal interaction (rounded down), including all bonuses. 
 
 #### Death  
 Creatures are killed when they are reduced to 0 health. A Spartan, on the other hand, is merely exposed to the Unconscious effect at 0 health. When a Spartan reaches 0 health, they are exposed to the Unconscious effect until they die, regain health in any way, or any ally uses the Revive Operation. While the Spartan is unconscious, they can continue to lose health, potentially bringing them to a negative health value. When a Spartan’s health reaches a negative amount equal to their maximum base health, they die permanently. In addition, on each of their turns after being exposed to the Unconscious effect, the damage dice for the attack that brought the Spartan to 0 health are rerolled, and they continue to take damage from the attack until the Unconscious effect ends or they die. Any negative health a Spartan has resets when they regain health in any way. An ally may use a Primary Operation to revive an unconscious Spartan, giving them 10 health and exposing them to the Wounded effect.

@@ -1,15 +1,16 @@
 ## Assassin
 The grass rustles as a Spartan armed only with a knife soundlessly sneaks up on his prey; an elite shipmaster. As he comes up behind him, the elite only has time for a single muffled scream before his throat is slit by the Assassin’s knife. With his objective accomplished, he slinks back into the grass, waiting for his next victim. He is an assassin, a precision oriented class that stalks its prey and eliminates them with an array of specialized melee weaponry in addition to standard firearms.
 
-**Statistics:**
+#### Statistics
 Health: 30  
 Shields: 35  
-Health per rank up: 4 (1d6)  
+Health Per Rank Up: 4 (1d6)  
+Interaction Points Per Rank Up: 5
 Speed: 45 feet  
 Size: Medium  
 Recommended Starting Weaponry: A Shotgun and a Magnum Pistol  
 Superiorities: Tracking, Charisma  
-Expertises: Stealth, Agility  
+Expertises: Stealth, Agility
 Gun Slots: 3  
 Grenade Slots: 5
 

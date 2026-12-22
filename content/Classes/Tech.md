@@ -4,7 +4,8 @@ A hacker sits at her computer attempting to upload a virus into the enemies’ s
 **Statistics:**  
 Health: 35  
 Shields: 40  
-Health per rank up: 5 (1d8)  
+Health Per Rank Up: 5 (1d8)  
+Interaction Points Per Rank Up: 5
 Speed: 35 feet  
 Size: Medium  
 Recommended Starting Weaponry: 2 Magnum Pistols  
@@ -25,7 +26,7 @@ Grenade Slots: 4
 
 ### 1st Lieutenant
 **Agile:** Add \+5 to all dodges.  
-**Medic:** During a downtime, you can create up to 3 medpacs.  
+**Medic:** During a downtime, you can create up to 3 medkits.  
 **Disable:** As a Secondary Operation you can disable any simple electronic device that you could normally influence with the Tech interaction within 20 feet of you for up to 1 minute. 
 
 ### Captain
@@ -43,7 +44,7 @@ Grenade Slots: 4
 ### Lieutenant Colonel
 **Anti-Gravity Armor:** Once per day you can activate a series of anti-gravity thrusters for up to ten minutes. These thrusters limit your speed to your base speed minus 5, however you can now walk on any surface, such as walls and ceilings. Additionally, difficult terrain does not limit your movement speed and you cannot take fall damage while this is active.  
 **Thermal Imaging Goggles:** Twice per downtime, for a minute each, you can activate thermal imaging goggles in your helmet that allow you to see and locate the thermal imaging of any creature within 60 feet, penetrating only through light underbrush and similar obstructions. These goggles allow you to ignore any penalties imposed by fighting in darkness. You can also read the current health and strength of the shields on up to 5 creatures.  
-**Doctor:** When using a medpac, the health regained is now equal to the amount rolled on a medicinal check, adding all bonuses.
+**Doctor:** When using a medkits, the health regained is now equal to the amount rolled on a medicinal check, adding all bonuses.
 
 ### Colonel Major
 **EMP:** 3 times per downtime, as Primary Operation, you may use an EMP grenade. The grenade can be thrown up to 30 feet, and has a radius of 10 feet. Any creatures or vehicles within that range must make a DC 85 dodge or be exposed to the Stunned effect. Any vehicle caught in the radius must complete a DC 60 dodge or be rendered immobile and unable to fire any weapons other than turrets. The stunned effect lasts for 3 rounds, or until the creature completes the dodge, which they may remake as a Primary Operation at the end of each of their turns, with the Dodge DC decreasing by ten each turn it is active. Additionally, at the end of each of the creature’s turns that it spends in the radius, regardless of whether it made the dodge or not, they take an additional 9 (2d8) shock damage but do not have to make a Fortitude interaction against the Stunned effect.  

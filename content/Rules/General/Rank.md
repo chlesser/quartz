@@ -22,3 +22,6 @@ Every time your increases, you are given the choice of switching one of your abi
 
 #### Health on Rank Up
 Every time your rank increases, you will gain a small amount of health dependent on your class. You gain this health for every rank except the starting rank of Second Lieutenant, where you receive the base amount of health for the class.
+
+#### Interaction Points on Rank Up
+Similar to health, you will gain a small amount of interaction points when you rank up to be distributed as you wish amongst any interactions. You gain these points for every rank except the starting rank of Second Lieutenant.

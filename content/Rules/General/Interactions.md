@@ -32,7 +32,7 @@ When attempting to recall a fact from earlier times, or any other piece of knowl
 Many activities that involve general strength will require a lifting roll. This can include lifting, moving and pulling heavy objects, but it can also be used for combat maneuvers like grappling.
 
 **Medicinal**   
-Recalling and utilizing medical knowledge falls under this interaction. Both an understanding of medicine, such as anatomy, biochemistry, psychology, etc, and medical skills such as first aid, administering medpacs, creating medicinal items, etc. would fall in this field. 
+Recalling and utilizing medical knowledge falls under this interaction. Both an understanding of medicine, such as anatomy, biochemistry, psychology, etc, and medical skills such as first aid, administering medkits, creating medicinal items, etc. would fall in this field. 
 
 **Stealth**   
 When attempting to go unnoticed, a Stealth interaction will be necessary. Stealth interactions involve obscuring oneself, whether moving, stationary, or attempting to keep actions hidden from observers. 

@@ -4,7 +4,8 @@ While the battle rages on, a Spartan on the backlines works on a mechanical appl
 **Statistics:**  
 Health: 45  
 Shields: 55  
-Health per rank up: 6 (1d10)  
+Health Per Rank Up: 6 (1d10)  
+Interaction Points Per Rank Up: 5
 Speed: 30 feet  
 Size: Medium  
 Recommended Starting Weaponry: Two SMGs  
@@ -25,7 +26,7 @@ Grenade Slots: 6
 
 ### 1st Lieutenant
 **Agile:** Add \+5 to all dodges.  
-**Medic:** During a downtime, you can create up to 3 medpacs.  
+**Medic:** During a downtime, you can create up to 3 medkits.  
 **Disable:** As a Secondary Operation you can disable any simple electronic device that you could normally influence with the Tech interaction within 20 feet of you for up to 1 minute. 
 
 ### Captain
@@ -43,7 +44,7 @@ Grenade Slots: 6
 ### Lieutenant Colonel
 **Anti-Gravity Armor:** Once per day you can activate a series of anti-gravity thrusters for up to 10 minutes. These thrusters limit your speed to your base speed minus 5, however you can now walk on any surface, such as walls and ceilings. Additionally, difficult terrain does not limit your movement speed and you cannot take fall damage while this is active.  
 **Thermal Imaging Goggles:** Twice per downtime, for a minute each, you can activate thermal imaging goggles in your helmet that allow you to see and locate the thermal imaging of any creature within 60 feet, penetrating only through light underbrush and similar obstructions. These goggles allow you to ignore any penalties imposed by fighting in darkness. You can also read the current health and strength of the shields on up to 5 creatures.  
-**Doctor:** When using a medpac, the health regained is now equal to the amount rolled on a Medicinal interaction without halving it, adding all bonuses.
+**Doctor:** When using a medkit, the health regained is now equal to the amount rolled on a Medicinal interaction without halving it, adding all bonuses.
 
 ### Colonel Major
 **Weapon Upgrade:** Every downtime, you may choose up to 3 weapons to boost their weapon attacks. Every attack dealt by these weapons deals an additional +1d8 of the weapon’s damage type, and the weapon’s Dodge DC increases by +5. These effects last until the beginning of the next downtime.

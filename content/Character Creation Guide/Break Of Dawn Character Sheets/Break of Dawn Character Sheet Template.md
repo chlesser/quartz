@@ -78,10 +78,11 @@ Ex: Engineer's Master Craftsman ability gives +20 to one interaction at a time*
 # Combat
 
 
-|            |             |                 |                     |              |
-| ---------- | ----------- | --------------- | ------------------- | ------------ |
-| **Health** | **Shields** | **Dodge Bonus** | **Current Effects** | **Medpacks** |
-| X/X        | Y/Y         | +5              | None                | 3            |
+|            |             |                 |                     |             |
+| ---------- | ----------- | --------------- | ------------------- | ----------- |
+| **Health** | **Shields** | **Dodge Bonus** | **Current Effects** | **Medkits** |
+| X/X        | Y/Y         | +5              | None                | 3           |
+|            |             |                 |                     |             |
 
 ## Grenades
 
